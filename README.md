@@ -1,4 +1,4 @@
-# RoboCode - ModoZero Tecnologia
+# EduKit - ModoZero Tecnologia
 
 Aplicação educacional para programação de robôs por blocos/sequências, com suporte a lógica de repetição e conexão Bluetooth via Capacitor.
 
